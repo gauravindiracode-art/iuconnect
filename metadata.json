@@ -1,0 +1,5 @@
+{
+  "name": "IUConnect Auth Portal",
+  "description": "A secure EdTech authentication portal featuring Google Sheets integration for user management, encrypted password storage, and a responsive design based on corporate branding.",
+  "requestFramePermissions": []
+}

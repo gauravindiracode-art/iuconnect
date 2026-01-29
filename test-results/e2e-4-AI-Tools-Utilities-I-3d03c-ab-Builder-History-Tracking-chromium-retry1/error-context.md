@@ -1,0 +1,64 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - button " IUConnect" [ref=e6] [cursor=pointer]:
+        - generic [ref=e7]:
+          - generic [ref=e9]: 
+          - generic [ref=e10]: IUConnect
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - button "" [ref=e13] [cursor=pointer]:
+            - generic [ref=e14]: 
+          - generic [ref=e15]:
+            - generic [ref=e16]: User
+            - generic [ref=e17]: viewer@demo.com
+        - button " Logout" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+          - generic [ref=e21]: Logout
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - heading "Welcome, viewer@demo.com" [level=1] [ref=e30]
+            - paragraph [ref=e31]: Your professional productivity workspace.
+          - button " Personalize Dashboard" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: 
+            - text: Personalize Dashboard
+        - generic [ref=e34]:
+          - button " UMS Sign-off Requirements and UAT sign-off management for UMS Launch Tool " [ref=e35] [cursor=pointer]:
+            - generic [ref=e37]: 
+            - heading "UMS Sign-off" [level=3] [ref=e38]
+            - paragraph [ref=e39]: Requirements and UAT sign-off management for UMS
+            - generic [ref=e40]:
+              - text: Launch Tool
+              - generic [ref=e41]: 
+          - button " Calculator Scientific calculator for essential professional tasks. Launch Tool " [ref=e42] [cursor=pointer]:
+            - generic [ref=e44]: 
+            - heading "Calculator" [level=3] [ref=e45]
+            - paragraph [ref=e46]: Scientific calculator for essential professional tasks.
+            - generic [ref=e47]:
+              - text: Launch Tool
+              - generic [ref=e48]: 
+          - button " Email Assistant AI-powered communication refinement for employees. Launch Tool " [ref=e49] [cursor=pointer]:
+            - generic [ref=e51]: 
+            - heading "Email Assistant" [level=3] [ref=e52]
+            - paragraph [ref=e53]: AI-powered communication refinement for employees.
+            - generic [ref=e54]:
+              - text: Launch Tool
+              - generic [ref=e55]: 
+          - button " Work Timer Deep focus time management for peak productivity. Launch Tool " [ref=e56] [cursor=pointer]:
+            - generic [ref=e58]: 
+            - heading "Work Timer" [level=3] [ref=e59]
+            - paragraph [ref=e60]: Deep focus time management for peak productivity.
+            - generic [ref=e61]:
+              - text: Launch Tool
+              - generic [ref=e62]: 
+      - button "" [ref=e63] [cursor=pointer]:
+        - generic [ref=e64]: 
+  - contentinfo [ref=e65]:
+    - paragraph [ref=e67]: © 2026 IUConnect. Empowering Learning through Secure Data.
+```

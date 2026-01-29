@@ -1,0 +1,74 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - button " IUConnect" [ref=e6] [cursor=pointer]:
+        - generic [ref=e7]:
+          - generic [ref=e9]: 
+          - generic [ref=e10]: IUConnect
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - button "" [ref=e13] [cursor=pointer]:
+            - generic [ref=e14]: 
+          - generic [ref=e15]:
+            - generic [ref=e16]: User
+            - generic [ref=e17]: ba@demo.com
+        - button " Logout" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+          - generic [ref=e21]: Logout
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - heading "Welcome, ba@demo.com" [level=1] [ref=e30]
+            - paragraph [ref=e31]: Your professional productivity workspace.
+          - button " Cancel" [ref=e32] [cursor=pointer]:
+            - generic [ref=e33]: 
+            - text: Cancel
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - heading "Customize Workspace" [level=2] [ref=e37]
+              - paragraph [ref=e38]: Select the tools that align with your daily workflow.
+            - button " Save Preferences" [ref=e40] [cursor=pointer]:
+              - generic [ref=e41]: 
+              - text: Save Preferences
+          - generic [ref=e42]:
+            - generic [ref=e43] [cursor=pointer]:
+              - generic [ref=e45]: 
+              - heading "UMS Sign-off" [level=3] [ref=e46]
+              - paragraph [ref=e47]: Requirements and UAT sign-off management for UMS
+              - generic [ref=e49]: 
+            - generic [ref=e50] [cursor=pointer]:
+              - generic [ref=e52]: 
+              - heading "Calculator" [level=3] [ref=e53]
+              - paragraph [ref=e54]: Scientific calculator for essential professional tasks.
+              - generic [ref=e56]: 
+            - generic [ref=e57] [cursor=pointer]:
+              - generic [ref=e59]: 
+              - heading "Email Assistant" [level=3] [ref=e60]
+              - paragraph [ref=e61]: AI-powered communication refinement for employees.
+              - generic [ref=e63]: +
+            - generic [ref=e64] [cursor=pointer]:
+              - generic [ref=e66]: 
+              - heading "Work Timer" [level=3] [ref=e67]
+              - paragraph [ref=e68]: Deep focus time management for peak productivity.
+              - generic [ref=e70]: 
+            - generic [ref=e71] [cursor=pointer]:
+              - generic [ref=e73]: 
+              - heading "Scratchpad" [level=3] [ref=e74]
+              - paragraph [ref=e75]: Capture meeting notes and rapid ideas instantly.
+              - generic [ref=e77]: +
+            - generic [ref=e78] [cursor=pointer]:
+              - generic [ref=e80]: 
+              - heading "Lingo Explorer" [level=3] [ref=e81]
+              - paragraph [ref=e82]: Master professional jargon and linguistic nuances.
+              - generic [ref=e84]: +
+      - button "" [ref=e85] [cursor=pointer]:
+        - generic [ref=e86]: 
+  - contentinfo [ref=e87]:
+    - paragraph [ref=e89]: © 2026 IUConnect. Empowering Learning through Secure Data.
+```

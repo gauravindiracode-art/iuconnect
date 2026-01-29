@@ -1,0 +1,235 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - button " IUConnect" [ref=e6] [cursor=pointer]:
+        - generic [ref=e7]:
+          - generic [ref=e9]: 
+          - generic [ref=e10]: IUConnect
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - button "" [ref=e13] [cursor=pointer]:
+            - generic [ref=e14]: 
+          - generic [ref=e15]:
+            - generic [ref=e16]: User
+            - generic [ref=e17]: ba@demo.com
+        - button " Logout" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+          - generic [ref=e21]: Logout
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - button " Dashboard" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: 
+          - text: Dashboard
+        - generic [ref=e27]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - generic [ref=e31]:
+                - heading "Governance Hub" [level=2] [ref=e32]
+                - paragraph [ref=e34]: UMS Sign-Off & Compliance
+              - generic [ref=e35]:
+                - generic [ref=e36]:
+                  - generic [ref=e37]: Access Level
+                  - generic [ref=e38]: B
+                - button "" [ref=e39] [cursor=pointer]:
+                  - generic [ref=e40]: 
+            - navigation [ref=e41]:
+              - button " Compliance Matrix" [ref=e42] [cursor=pointer]:
+                - generic [ref=e43]: 
+                - text: Compliance Matrix
+              - button " Workflow Hub" [ref=e44] [cursor=pointer]:
+                - generic [ref=e45]: 
+                - text: Workflow Hub
+          - generic [ref=e46]:
+            - generic [ref=e48]:
+              - generic [ref=e49]:
+                - generic [ref=e50]:
+                  - heading "Workflow Queue" [level=4] [ref=e51]
+                  - button "+ New" [ref=e52] [cursor=pointer]:
+                    - generic [ref=e53]: +
+                    - text: New
+                - generic [ref=e54]:
+                  - generic [ref=e55]: 
+                  - textbox "Filter..." [ref=e56]
+              - generic [ref=e57]:
+                - generic [ref=e58] [cursor=pointer]:
+                  - paragraph [ref=e59]: ST-73A68E93
+                  - heading "Isolation Test 1769690446952" [level=5] [ref=e60]
+                  - generic [ref=e62]: Requirements in review
+                - generic [ref=e63] [cursor=pointer]:
+                  - paragraph [ref=e64]: ST-41C88CF8
+                  - heading "Isolation Test 1769690322582" [level=5] [ref=e65]
+                  - generic [ref=e67]: Requirements in review
+                - generic [ref=e68] [cursor=pointer]:
+                  - paragraph [ref=e69]: ST-27536392
+                  - heading "E2E Story 1769689815225" [level=5] [ref=e70]
+                  - generic [ref=e72]: Requirements in review
+                - generic [ref=e73] [cursor=pointer]:
+                  - paragraph [ref=e74]: ST-BB82491E
+                  - heading "E2E Story 1769689795629" [level=5] [ref=e75]
+                  - generic [ref=e77]: Requirements in review
+                - generic [ref=e78] [cursor=pointer]:
+                  - paragraph [ref=e79]: ST-37A0E900
+                  - heading "2323" [level=5] [ref=e80]
+                  - generic [ref=e82]: UAT in review
+                - generic [ref=e83] [cursor=pointer]:
+                  - paragraph [ref=e84]: ST-F439D514
+                  - heading "111" [level=5] [ref=e85]
+                  - generic [ref=e87]: UAT in review
+                - generic [ref=e88] [cursor=pointer]:
+                  - paragraph [ref=e89]: ST-29EA507F
+                  - heading "asa as" [level=5] [ref=e90]
+                  - generic [ref=e92]: Requirements in review
+                - generic [ref=e93] [cursor=pointer]:
+                  - paragraph [ref=e94]: ST-0F89C998
+                  - heading "Academic Calendar" [level=5] [ref=e95]
+                  - generic [ref=e97]: Draft
+                - generic [ref=e98] [cursor=pointer]:
+                  - paragraph [ref=e99]: ST-1D153893
+                  - heading "444" [level=5] [ref=e100]
+                  - generic [ref=e102]: Draft
+                - generic [ref=e103] [cursor=pointer]:
+                  - paragraph [ref=e104]: ST-1DA78064
+                  - heading "sd123" [level=5] [ref=e105]
+                  - generic [ref=e107]: Draft
+                - generic [ref=e108] [cursor=pointer]:
+                  - paragraph [ref=e109]: ST-D73FA8EA
+                  - heading "f fgfghb gf gf" [level=5] [ref=e110]
+                  - generic [ref=e112]: Requirements in review
+                - generic [ref=e113] [cursor=pointer]:
+                  - paragraph [ref=e114]: ST-21A4D2CA
+                  - heading "df fdf" [level=5] [ref=e115]
+                  - generic [ref=e117]: Draft
+                - generic [ref=e118] [cursor=pointer]:
+                  - paragraph [ref=e119]: ST-E4E9B9E0
+                  - heading "sd ds sd" [level=5] [ref=e120]
+                  - generic [ref=e122]: Draft
+                - generic [ref=e123] [cursor=pointer]:
+                  - paragraph [ref=e124]: ST-9F900100
+                  - heading "sd d dd" [level=5] [ref=e125]
+                  - generic [ref=e127]: UAT approved
+                - generic [ref=e128] [cursor=pointer]:
+                  - paragraph [ref=e129]: ST-DEFD2AE1
+                  - heading "ds dsd333333333333333" [level=5] [ref=e130]
+                  - generic [ref=e132]: Draft
+                - generic [ref=e133] [cursor=pointer]:
+                  - paragraph [ref=e134]: ST-FF66229B
+                  - heading "dsd sdsd" [level=5] [ref=e135]
+                  - generic [ref=e137]: Draft
+                - generic [ref=e138] [cursor=pointer]:
+                  - paragraph [ref=e139]: ST-B993A731
+                  - heading "sd sdsd" [level=5] [ref=e140]
+                  - generic [ref=e142]: Draft
+                - generic [ref=e143] [cursor=pointer]:
+                  - paragraph [ref=e144]: ST-7C030570
+                  - heading "as s assa" [level=5] [ref=e145]
+                  - generic [ref=e147]: Draft
+                - generic [ref=e148] [cursor=pointer]:
+                  - paragraph [ref=e149]: ST-74473ECE
+                  - heading "sd sd dsd" [level=5] [ref=e150]
+                  - generic [ref=e152]: Draft
+                - generic [ref=e153] [cursor=pointer]:
+                  - paragraph [ref=e154]: ST-DB9CDE82
+                  - heading "sd dsdds" [level=5] [ref=e155]
+                  - generic [ref=e157]: Draft
+                - generic [ref=e158] [cursor=pointer]:
+                  - paragraph [ref=e159]: ST-B5A28376
+                  - heading "Example Feature 1" [level=5] [ref=e160]
+                  - generic [ref=e162]: Draft
+                - generic [ref=e163] [cursor=pointer]:
+                  - paragraph [ref=e164]: ST-818F008B
+                  - heading "Example Feature 2" [level=5] [ref=e165]
+                  - generic [ref=e167]: Draft
+                - generic [ref=e168] [cursor=pointer]:
+                  - paragraph [ref=e169]: ST-042AA8BE
+                  - heading "Example Feature 3" [level=5] [ref=e170]
+                  - generic [ref=e172]: Draft
+                - generic [ref=e173] [cursor=pointer]:
+                  - paragraph [ref=e174]: ST-1E244E73
+                  - heading "Example Feature 4" [level=5] [ref=e175]
+                  - generic [ref=e177]: Draft
+                - generic [ref=e178] [cursor=pointer]:
+                  - paragraph [ref=e179]: ST-E2E8C7A9
+                  - heading "Example Feature 5" [level=5] [ref=e180]
+                  - generic [ref=e182]: Draft
+                - generic [ref=e183] [cursor=pointer]:
+                  - paragraph [ref=e184]: ST-3EB77DCF
+                  - heading "Example Feature 6" [level=5] [ref=e185]
+                  - generic [ref=e187]: Draft
+                - generic [ref=e188] [cursor=pointer]:
+                  - paragraph [ref=e189]: ST-18454FAF
+                  - heading "Example Feature 7" [level=5] [ref=e190]
+                  - generic [ref=e192]: Draft
+                - generic [ref=e193] [cursor=pointer]:
+                  - paragraph [ref=e194]: ST-5E6952B7
+                  - heading "Example Feature 8" [level=5] [ref=e195]
+                  - generic [ref=e197]: Draft
+                - generic [ref=e198] [cursor=pointer]:
+                  - paragraph [ref=e199]: ST-1CC4A2F2
+                  - heading "Class time table report" [level=5] [ref=e200]
+                  - generic [ref=e202]: Draft
+                - generic [ref=e203] [cursor=pointer]:
+                  - paragraph [ref=e204]: ST-F936B411
+                  - heading "DDFDF" [level=5] [ref=e205]
+                  - generic [ref=e207]: UAT approved
+                - generic [ref=e208] [cursor=pointer]:
+                  - paragraph [ref=e209]: ST-C0AD938A
+                  - heading "sd d sdsd" [level=5] [ref=e210]
+                  - generic [ref=e212]: Draft
+                - generic [ref=e213] [cursor=pointer]:
+                  - paragraph [ref=e214]: ST-1A15A872
+                  - heading "dsdsd" [level=5] [ref=e215]
+                  - generic [ref=e217]: Draft
+                - generic [ref=e218] [cursor=pointer]:
+                  - paragraph [ref=e219]: ST-3F9002E1
+                  - heading "new storysdsd" [level=5] [ref=e220]
+                  - generic [ref=e222]: Draft
+                - generic [ref=e223] [cursor=pointer]:
+                  - paragraph [ref=e224]: ST-EFE4E085
+                  - heading "Test title" [level=5] [ref=e225]
+                  - generic [ref=e227]: Requirements in review
+                - generic [ref=e228] [cursor=pointer]:
+                  - paragraph [ref=e229]: ST-F0442DF1
+                  - heading "story 2" [level=5] [ref=e230]
+                  - generic [ref=e232]: UAT approved
+                - generic [ref=e233] [cursor=pointer]:
+                  - paragraph [ref=e234]: ST-8F2D461D
+                  - heading "story 1" [level=5] [ref=e235]
+                  - generic [ref=e237]: UAT approved
+            - generic [ref=e239]:
+              - generic [ref=e240]:
+                - generic [ref=e241]:
+                  - button "" [ref=e242] [cursor=pointer]:
+                    - generic [ref=e243]: 
+                  - generic [ref=e244]:
+                    - heading "Isolation Test 1769690446952" [level=2] [ref=e245]
+                    - paragraph [ref=e246]: ST-73A68E93 · 1/29/2026
+                - generic [ref=e247]:
+                  - button " Details" [ref=e248] [cursor=pointer]:
+                    - generic [ref=e249]: 
+                    - generic [ref=e250]: Details
+                  - button " Discussion" [ref=e251] [cursor=pointer]:
+                    - generic [ref=e252]: 
+                    - generic [ref=e253]: Discussion
+                  - button " Governance Ledger" [ref=e254] [cursor=pointer]:
+                    - generic [ref=e255]: 
+                    - generic [ref=e256]: Governance Ledger
+              - generic [ref=e258]:
+                - generic [ref=e259]:
+                  - generic [ref=e260]:
+                    - paragraph [ref=e261]: Status Controller
+                    - paragraph [ref=e262]: Requirements in review
+                  - button " Push to Development" [ref=e264] [cursor=pointer]:
+                    - generic [ref=e265]: 
+                    - text: Push to Development
+                - heading " Technical Requirement" [level=3] [ref=e267]:
+                  - generic [ref=e268]: 
+                  - text: Technical Requirement
+      - button "" [ref=e269] [cursor=pointer]:
+        - generic [ref=e270]: 
+  - contentinfo [ref=e271]:
+    - paragraph [ref=e273]: © 2026 IUConnect. Empowering Learning through Secure Data.
+```
